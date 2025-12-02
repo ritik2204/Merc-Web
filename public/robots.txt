@@ -1,0 +1,10 @@
+User-agent: *
+Allow: /
+Allow: /products
+Allow: /gallery
+Allow: /about
+Allow: /customizer
+Disallow: /admin
+Disallow: /api
+
+Sitemap: https://legend.app/sitemap.xml
